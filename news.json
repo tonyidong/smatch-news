@@ -1,0 +1,24 @@
+{
+  "news": [
+    {
+      "id": "mini-games",
+      "title": "Mini games are here!",
+      "text": "You can now find mini games on the road. They’re short, and a good score wins you a better prize.\n\nHere are some gems to celebrate. Have fun!",
+      "image": "img/mini-games.jpg",
+      "from": "2026-12-31",
+      "to": "2027-01-31",
+      "gift": { "gems": 50 },
+      "min": "4.0"
+    },
+    {
+      "id": "new-year-2027",
+      "title": "Happy New Year!",
+      "text": "Every run brings home double Embers this weekend.",
+      "image": "img/new-year.jpg",
+      "from": "2026-12-31",
+      "to": "2027-01-03",
+      "embers": 2,
+      "test": true
+    }
+  ]
+}
